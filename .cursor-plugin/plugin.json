@@ -1,0 +1,20 @@
+{
+  "name": "tugboat",
+  "displayName": "Tugboat",
+  "version": "0.1.0",
+  "description": "Read your mobile apps' sessions, replays, findings and screen maps from Tugboat.",
+  "author": {
+    "name": "Tugboat"
+  },
+  "homepage": "https://docs.gettugboat.com/docs/mcp-overview",
+  "repository": "https://github.com/blendto/tugboat-plugins",
+  "logo": "assets/logo.png",
+  "category": "integrations",
+  "keywords": [
+    "mobile",
+    "product analytics",
+    "session replay",
+    "findings"
+  ],
+  "mcpServers": "./.mcp.json"
+}

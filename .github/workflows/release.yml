@@ -1,0 +1,25 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Package for ChatGPT and Codex
+        run: |
+          paths=(plugin.json mcp.json assets)
+          [ -d skills ] && paths+=(skills)
+          zip -qrX "$RUNNER_TEMP/tugboat-openai.zip" "${paths[@]}"
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" "$RUNNER_TEMP/tugboat-openai.zip" \
+            --title "$GITHUB_REF_NAME" --notes "Tugboat plugin ${GITHUB_REF_NAME#v}."

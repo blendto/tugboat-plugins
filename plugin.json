@@ -1,0 +1,45 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tugboat",
+  "version": "0.1.0",
+  "description": "Read your mobile apps' sessions, replays, findings and screen maps from Tugboat.",
+  "author": {
+    "name": "Tugboat",
+    "url": "https://gettugboat.com"
+  },
+  "homepage": "https://gettugboat.com",
+  "repository": "https://github.com/blendto/tugboat-plugins",
+  "keywords": [
+    "mobile",
+    "product analytics",
+    "session replay",
+    "findings"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Tugboat",
+        "shortDescription": "Mobile app findings & replays",
+        "longDescription": "Tugboat watches how people use your mobile apps and finds the problems and insights in their sessions. Connect your Tugboat account to search those findings, read the observations and session replays behind them, and look up the screens, states and components of each build. Read-only: Tugboat never changes your data, and you only see the apps of the organization you sign in with.",
+        "developerName": "Tugboat",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Search findings",
+          "Read session replays",
+          "Search app screens"
+        ],
+        "websiteURL": "https://gettugboat.com",
+        "supportURL": "https://docs.gettugboat.com/docs/support",
+        "privacyPolicyURL": "https://docs.gettugboat.com/docs/privacy-policy",
+        "termsOfServiceURL": "https://docs.gettugboat.com/docs/terms-of-service",
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/logo.png",
+        "defaultPrompt": [
+          "What are the most severe problems Tugboat found in my app this week?",
+          "Show me a session replay behind the top checkout finding.",
+          "Which screens in my latest build are part of onboarding?"
+        ]
+      }
+    }
+  }
+}

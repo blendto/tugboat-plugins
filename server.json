@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.gettugboat/tugboat",
+  "title": "Tugboat",
+  "description": "Read your mobile apps' sessions, replays, findings and screen maps from Tugboat.",
+  "version": "0.1.0",
+  "websiteUrl": "https://docs.gettugboat.com/docs/mcp-overview",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.gettugboat.com/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://mcp.gettugboat.com/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ]
+}
