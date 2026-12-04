@@ -1,7 +1,7 @@
 {
   "name": "tugboat",
   "displayName": "Tugboat",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Read your mobile apps' sessions, replays, findings and screen maps from Tugboat.",
   "author": {
     "name": "Tugboat"

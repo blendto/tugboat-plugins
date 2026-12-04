@@ -13,7 +13,8 @@ Cursor, VS Code and Codex are in the
 
 ## Tools
 
-All tools are read-only and see only the apps of the organization you sign in with.
+Every tool but `send_feedback` is read-only, and all of them see only the apps of the organization
+you sign in with. `send_feedback` sends the Tugboat team a note about the tools themselves.
 
 | Tool | Description |
 | --- | --- |
@@ -24,6 +25,7 @@ All tools are read-only and see only the apps of the organization you sign in wi
 | `list_builds` | List an app's mapped builds |
 | `search_manifest` | Search a build's journeys, screens, states and components |
 | `get_screen` | Get one screen in detail |
+| `send_feedback` | Tell the Tugboat team what went wrong or is missing |
 
 ## Links
 

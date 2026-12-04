@@ -3,7 +3,7 @@
   "name": "com.gettugboat/tugboat",
   "title": "Tugboat",
   "description": "Read your mobile apps' sessions, replays, findings and screen maps from Tugboat.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "websiteUrl": "https://docs.gettugboat.com/docs/mcp-overview",
   "remotes": [
     {

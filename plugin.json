@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tugboat",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Read your mobile apps' sessions, replays, findings and screen maps from Tugboat.",
   "author": {
     "name": "Tugboat",
@@ -20,7 +20,7 @@
       "interface": {
         "displayName": "Tugboat",
         "shortDescription": "Mobile app findings & replays",
-        "longDescription": "Tugboat watches how people use your mobile apps and finds the problems and insights in their sessions. Connect your Tugboat account to search those findings, read the observations and session replays behind them, and look up the screens, states and components of each build. Read-only: Tugboat never changes your data, and you only see the apps of the organization you sign in with.",
+        "longDescription": "Tugboat watches how people use your mobile apps and finds the problems and insights in their sessions. Connect your Tugboat account to search those findings, read the observations and session replays behind them, and look up the screens, states and components of each build. Tugboat never changes your data, the only thing it sends is feedback about its own tools, and you only see the apps of the organization you sign in with.",
         "developerName": "Tugboat",
         "category": "Developer Tools",
         "capabilities": [
