@@ -25,6 +25,7 @@ you sign in with. `send_feedback` sends the Tugboat team a note about the tools 
 | `list_builds` | List an app's mapped builds |
 | `search_manifest` | Search a build's journeys, screens, states and components |
 | `get_screen` | Get one screen in detail |
+| `describe_tugboat_tool` | Explain every field another tool's result can have |
 | `send_feedback` | Tell the Tugboat team what went wrong or is missing |
 
 ## Links
