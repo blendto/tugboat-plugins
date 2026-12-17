@@ -21,6 +21,7 @@ you sign in with. `send_feedback` sends the Tugboat team a note about the tools 
 | `list_apps` | List your organization's apps |
 | `search_findings` | Search the problems and insights found in an app's sessions |
 | `get_finding` | Get one finding and the observations behind it |
+| `search_sessions` | Find an app's sessions by platform, version, time or route |
 | `get_session_replay` | Follow one session's events and frames |
 | `list_builds` | List an app's mapped builds |
 | `search_manifest` | Search a build's journeys, screens, states and components |
